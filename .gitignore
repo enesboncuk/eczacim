@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Streamlit
+.streamlit/
+
+# Data and cache
+uploads/
+data/sut_docs/
+reports/
+*.sqlite3
+*.db
+
+# Jupyter/Notebook
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Office temp and backups
+~$*.docx
+~$*.xlsx
+*.tmp
+
+# Logs
+*.log
+
+# Build/Dist
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/

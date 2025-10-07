@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SUT Kontrol Sonuçları</title>
+</head>
+<body>
+  <h2>Kontrol Sonuçları</h2>
+  <table border="1">
+    <tr><th>İlaç</th><th>Durum</th><th>Açıklama</th></tr>
+    {% for r in results %}
+    <tr style="background-color: {% if r['durum']=="Uygun" %}lightgreen{% else %}salmon{% endif %}">
+      <td>{{ r['ilaç'] }}</td>
+      <td>{{ r['durum'] }}</td>
+      <td>{{ r['açıklama'] }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+  <br>
+  <a href="{{ url_for('download', filename=report) }}">📥 PDF Raporu İndir</a>
+  <br><br>
+  <a href="{{ url_for('index') }}">Yeni Reçete Kontrol Et</a>
+</body>
+</html>
